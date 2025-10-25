@@ -1,0 +1,20 @@
+﻿# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+# Virtual environments
+.venv/
+venv/
+ENV/
+# Jupyter
+.ipynb_checkpoints/
+# Build artifacts
+build/
+dist/
+*.egg-info/
+# Editors/OS
+.vscode/
+.DS_Store
+Thumbs.db
